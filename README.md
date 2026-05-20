@@ -1,2 +1,3 @@
 # sufi-demo
-Thisi s the my first Git repository
+This is the my first Git repository
+Author-Moin
